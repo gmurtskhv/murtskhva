@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>რეგისტრაცია</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="registracion.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+
+</head>
+
+<body>
+
+<header>
+    <!-- ზედა ზოლი -->
+    <div class="top-header">
+
+        <div class="left-side">
+            <a href="index.html">
+                <img src="photo/images.png" alt="1TV Logo" class="tv-logo">
+            </a>
+
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="right-side">
+            <a href="#" class="tvplay">1TV PLAY</a>
+            <a href="#" class="live-blue"><i class="fa-brands fa-facebook"></i>LIVE</a>
+            <a href="#" class="live-red">LIVE <i class="fa-solid fa-play"></i></a>
+            <a href="registration.html"><i class="fa-solid fa-user"></i></a>
+
+            <form action="" class="search"><a href="#"><input type="text " placeholder="ძიება"><i class="fa-solid fa-magnifying-glass"></i></a></form>
+        </div>
+
+    </div>
+
+    
+    <nav>
+        <ul class="menu-left">
+            <li><a href="#">ახალი ამბები</a></li>
+            <li><a href="#">ტელევიზია</a></li>
+            <li><a href="#">რადიო</a></li>
+            <li><a href="#">ტელეპროგრამა</a></li>
+            <li><a href="#">მოამბე</a></li>
+            <li><a href="#">სპორტი</a></li>
+            <li><a href="#">მეტი</a></li>
+        </ul>
+
+        <ul class="menu-right">
+            <li><a href="#">ორგანიზაცია</a></li>
+            <li><a href="#">შემოგვიერთდით</a></li>
+            <li><a href="contact.html">კონტაქტი</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+
+<main class="registration-page">
+
+    <div class="registration-container">
+
+        <h2>რეგისტრაცია</h2>
+
+        <p class="form-description">
+            შეავსეთ ქვემოთ მოცემული ინფორმაცია
+        </p>
+
+        <form action="/registr" method="post" class="registration-form">
+
+
+        <label for="name">სახელი:</label>
+<input type="text" id="name" name="name" required placeholder="Name">
+
+        <label for="email">ელფოსტა:</label>
+<input type="email" id="email" name="email"
+ required
+placeholder="Email">
+
+
+
+
+<label for="age">ასაკი:</label>
+<input type="number" id="age" name="age" required min="16" max="100" placeholder="Age">
+
+        <label for="phone">ტელეფონი</label>
+<input type="tel" id="phone" name="phone" required pattern="5[0-9]{8}"
+    title="ტელეფონის ნომერი უნდა შედგებოდეს 9 ციფრისგან და იწყებოდეს 5-ით. მაგალითად: 599123456" placeholder="Number">
+
+        <label for="birthday">დაბადების თარიღი</label>
+<input type="date" id="birthday" name="birthday" required>
+
+
+<label for="city">ქალაქი:</label>
+
+<select name="city" id="city">
+
+<option value="tbl">თბილისი</option>
+
+<option value="btm">ბათუმი</option>
+
+<option value="kut">ქუთაისი</option>
+
+</select>
+
+<label for="message">შეტრობინება:</label>
+<textarea name="message" id="message" rows="5" cols="30" placeholder="დატოვე შეტრობინება" required minlength="2" maxlength="50"></textarea>
+
+
+<fieldset class="plan">
+
+<legend>არიჩიე სასურველი </legend >
+
+<input type="radio" id="low" name="plan">
+<label for="low">დაბალი</label>
+
+
+<input type="radio" id="standart" name="plan">
+<label for="standart">სტანდარტული</label>
+
+
+<input type="radio" id="premium" name="plan">
+<label for="premium">პრემიუმი</label>
+
+
+
+
+<button type="submit">გაგზავნა</button>
+
+
+
+<button type="reset">გასუფთავება</button>
+
+</fieldset>
+
+
+<fieldset>
+
+<legend>წესები და პირობები</legend>
+
+<input type="checkbox" id="list" name="list" required>
+<label for="list">ვეთანხმები წესებს</label>
+
+
+<script>
+    const header = document.querySelector('.site-header');
+    const burger = document.querySelector('.burger-button');
+
+    burger.addEventListener('click', () => {
+        header.classList.toggle('menu-open');
+
+        const open = header.classList.contains('menu-open');
+
+        burger.textContent = open ? '✕' : '☰';
+        burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label',
+            open ? 'მენიუს დახურვა' : 'მენიუს გახსნა');
+    });
+</script>
+
+</body>
+</html>
+
+
+
+</body>
+</html>

@@ -1,0 +1,751 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: rgb(35, 35, 36);
+    width: 100%;
+    padding: 0 4%;
+}
+
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    border-bottom: 1px solid rgb(51, 48, 48);
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.tv-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+
+
+
+.socials {
+    display: flex;
+    gap: 15px;
+    border-left: 1px solid #363535;
+    padding-left: 20px;
+}
+
+.socials a {
+    color: #c5cbd0;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.right-side a {
+    color: #d0c5c6;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.tvplay,
+.live-blue,
+.live-red {
+    padding: 12px 20px;
+    border: 1px solid rgb(170, 170, 170);
+    border-radius: 4px;
+}
+
+.live-blue {
+    background-color:transparent;
+    border-color: rgb(63, 63, 204);
+    display: inline-flex;
+    gap: 5px;
+    color: rgb(63, 63, 204) !important;
+}
+
+.live-blue i {
+    color: rgb(63, 63, 204);
+}
+
+
+
+.live-red {
+    background-color: red;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 50px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: rgb(197, 203, 208);
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/*--------------------------HEADER---------------------------------*/
+
+
+
+
+/*--------------------------MAIN---------------------------------*/
+
+
+/* მთავარი სიახლეების კონტეინერი */
+
+.hero-section {
+    width: 100%;
+    padding: 30px 0;
+    background:
+        linear-gradient(
+            rgba(15, 18, 20, 0.88),
+            rgba(15, 18, 20, 0.88)
+        ),
+        url("photo/1795331307-iliatopuria.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;}
+
+
+.news-container {
+    width: 92%;
+    max-width: 1700px;
+    margin:  auto;
+
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 40px;
+    
+}
+
+main {
+    width: 100%;
+    background-color: rgb(54, 53, 53);
+    padding: 0;
+}
+
+
+
+.main-news {
+    position: relative;
+    height: 590px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.main-news img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+
+.main-news:hover img {
+    transform: scale(1.05);
+}
+
+
+
+.news-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 35px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.95)
+    );
+
+    color: white;
+}
+
+.news-title h2 {
+    font-size: clamp(18px, 1.5vw, 24px);
+    font-weight: 500;
+    border-left: 6px solid rgb(177, 157, 160);
+    padding-left: 20px;
+}
+
+
+
+
+
+.side-news {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.small-news {
+    background-color: rgb(23, 28, 32);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.small-news img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    display: block;
+}
+
+.small-news-text {
+    padding: 15px;
+    color: white;
+    transition: transform 0.4s ease;
+}
+
+.small-news:hover img {
+    transform: scale(1.05);
+}
+
+.small-news-text h3 {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/*--------------------------------------------------------------------*/
+
+
+/* --------------------------------
+   ქვედა სიახლეების განლაგება
+-------------------------------- */
+
+main {
+    background-color: rgb(255, 255, 255);
+}
+
+
+/* მთელი კონტეინერი */
+
+.content-layout {
+    width: 92%;
+    max-width: 1380px;
+    margin: 40px auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(250px, 1fr);
+    gap: 20px;
+}
+
+
+/* მარცხენა მხარე */
+
+.categories {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+
+/* კატეგორიის ბლოკი */
+
+.category {
+    padding: 22px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* პოლიტიკის ფერები */
+
+.politics {
+    background-color: rgb(239, 240, 241);
+    color: rgb(35, 35, 36);
+}
+
+
+/* მსოფლიოს ფერები */
+
+.world {
+    background-color: rgb(35, 41, 44);
+    color: white;
+}
+
+
+/* სათაური და ისრები */
+
+.category-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.category-header h2 {
+    font-size: 21px;
+    font-weight: 600;
+}
+
+
+
+
+/* სიახლეების ჰორიზონტალური განლაგება */
+
+.news-list {
+    display: flex;
+    gap: 15px;
+
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.news-list::-webkit-scrollbar {
+    display: none;
+}
+
+
+/* თითოეული სიახლე */
+
+.category-card {
+    flex: 0 0 calc((100% - 30px) / 3);
+    min-width: 0;
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+
+    transition: transform 0.4s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.04);
+}
+
+.category-card .date {
+    font-size: 13px;
+    margin-top: 24px;
+    margin-bottom: 12px;
+    color: #777;
+}
+
+.category-card h3 {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+
+
+/* --------------------------------
+   LIVE მარჯვენა მხარე
+-------------------------------- */
+
+.live-sidebar {
+    border-left: 1px solid rgb(221, 221, 221);
+    padding-left: 20px;
+}
+
+.live-sidebar > h3 {
+    font-size: 17px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+
+/* ერთი ვიდეოს ბლოკი */
+
+.live-card {
+    padding-bottom: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgb(221, 221, 221);
+}
+
+.video-image {
+    width: 100%;
+    height: 165px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.video-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.video-image:hover img {
+    transform: scale(1.05);
+}
+
+
+/* ვიდეოს Play ღილაკი */
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 48px;
+    height: 38px;
+
+    background-color: rgb(208, 0, 32);
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.play-button:hover {
+    background-color: white;
+    color: rgb(208, 0, 32);
+}
+
+
+/* YouTube Live წარწერა */
+
+.youtube-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    color: rgb(200, 16, 46);
+    border: 1px solid rgb(200, 16, 46);
+    border-radius: 4px;
+
+    padding: 3px 7px;
+    font-size: 12px;
+
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.live-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    color: rgb(51, 51, 51);
+}
+
+
+/* --------------------------------
+   Responsive - ტელეფონი და პლანშეტი
+-------------------------------- */
+
+@media (max-width: 900px) {
+
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .live-sidebar {
+        border-left: none;
+        padding-left: 0;
+    }
+
+    .category-card {
+        flex: 0 0 calc((100% - 15px) / 2);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .content-layout {
+        width: 95%;
+    }
+
+    .category {
+        padding: 15px;
+    }
+
+    .category-card {
+        flex: 0 0 85%;
+    }
+
+    .category-card img {
+        height: 180px;
+    }
+
+}
+
+
+
+
+
+
+/*---------------- უახლესი ამბები ----------------*/
+
+.latest-news {
+    width: 100%;
+}
+
+/* მთავარი სათაური */
+
+.latest-news h2 {
+    font-size: 22px;
+    color: #232324;
+    margin-bottom: 22px;
+}
+
+
+/* თითოეული სიახლის ბარათი */
+
+.latest-card {
+    display: flex;
+    gap: 24px;
+
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+
+    border-bottom: 1px solid #ccc;
+    cursor: pointer;
+}
+
+
+/* ფოტოს კონტეინერი */
+
+.latest-image {
+    width: 32%;
+    flex-shrink: 0;
+
+    aspect-ratio: 3 / 2;
+
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+
+/* სიახლის ფოტო */
+
+.latest-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.8s ease;
+}
+
+
+/* ფოტოს ნელა გადიდება */
+
+.latest-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* მარჯვენა მხარეს ტექსტი */
+
+.latest-text {
+    flex: 1;
+}
+
+
+/* სიახლის სათაური */
+
+.latest-text h3 {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #232324;
+}
+
+
+/* გამოქვეყნების თარიღი */
+
+.latest-date {
+    font-size: 13px;
+    color: #777;
+
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+@media (max-width: 550px) {
+
+    .latest-card {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .latest-image {
+        width: 100%;
+    }
+
+    .latest-text h3 {
+        font-size: 16px;
+    }
+
+}
+
+
+/*------------- მარჯვენა მხარეს პროექტები -------------*/
+
+.sidebar-projects {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+
+/* თითოეული ბარათი */
+
+.project-card {
+    width: 100%;
+}
+
+
+/* ბმულის გაფორმება */
+
+.project-card a {
+    display: block;
+    text-decoration: none;
+    color: rgb(35, 35, 36);
+}
+
+
+/* ბარათის ფოტო */
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 7 / 10;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* ბარათის სათაური */
+
+.project-card h2 {
+    font-size: 20px;
+    font-weight: 800;
+    margin-top: 18px;
+}
+
+
+/* სათაურის ქვემოთ შავი ხაზი */
+
+.project-card h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 5px;
+    background-color: rgb(0, 0, 0);
+    margin-top: 12px;
+}
+
+
+/* მაუსის მიტანის ეფექტი */
+
+.project-card:hover h2 {
+    color: rgb(200, 16, 46);
+}
+
+
+
+/* ================= Responsive design ================= */
+.burger-button { display: none; }
+.site-header .search { display: flex; align-items: center; gap: 8px; color: white; }
+.site-header .search input { min-width: 0; width: 140px; padding: 8px; border: 1px solid #aaa; border-radius: 4px; }
+.categories, .live-sidebar, .side-news, .small-news, .latest-text { min-width: 0; }
+.news-container { grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); }
+.small-news img { transition: transform 0.4s ease; }
+.play-button { transition: background-color .3s ease, color .3s ease; }
+.latest-text, .category-card, .project-card { overflow-wrap: anywhere; }
+
+/* Header: burger menu */
+@media (max-width: 1250px) {
+    .site-header .top-header { height: auto; min-height: 70px; flex-wrap: wrap; gap: 12px; padding: 12px 0; }
+    .site-header .burger-button { display: block; margin-left: auto; background: transparent; color: white; border: 1px solid #777; border-radius: 6px; font-size: 26px; width: 44px; height: 44px; cursor: pointer; }
+    .site-header .right-side, .site-header nav, .site-header .socials { display: none; }
+    .site-header.menu-open .right-side { display: flex; flex-wrap: wrap; width: 100%; padding: 10px 0; }
+    .site-header.menu-open nav { display: flex; flex-direction: column; align-items: stretch; padding: 12px 0; gap: 12px; }
+    .site-header.menu-open nav ul { flex-direction: column; align-items: stretch; gap: 0; }
+    .site-header.menu-open nav a { display: block; padding: 12px 0; border-bottom: 1px solid #444; }
+    .site-header.menu-open .socials { display: flex; flex-wrap: wrap; border: 0; padding: 0; gap: 10px; }
+    .site-header .left-side { flex: 1; flex-wrap: wrap; gap: 12px; min-width: 0; }
+    .site-header .search { width: 100%; }
+    .site-header .search input { flex: 1; width: auto; }
+    .news-container { gap: 20px; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+    .main-news { height: clamp(360px, 48vw, 590px); }
+}
+.burger-button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* Tablet */
+@media (max-width: 900px) {
+    .news-container { grid-template-columns: minmax(0, 1fr); }
+    .main-news { height: auto; aspect-ratio: 16 / 9; }
+    .side-news { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .small-news img { height: auto; aspect-ratio: 16 / 9; }
+    .content-layout { grid-template-columns: minmax(0, 1fr); margin: 25px auto; }
+    .live-sidebar { border-left: 0; padding-left: 0; border-top: 1px solid #ddd; padding-top: 20px; }
+    .video-image { height: auto; aspect-ratio: 16 / 9; }
+    .sidebar-projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+    .project-card h2 { font-size: 17px; }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .hero-section { padding: 15px 0; }
+    .news-container { width: 95%; gap: 15px; }
+    .main-news { aspect-ratio: 4 / 3; }
+    .news-title { padding: 15px; }
+    .news-title h2 { font-size: 16px; padding-left: 10px; }
+    .side-news { grid-template-columns: minmax(0, 1fr); }
+    .small-news-text h3 { font-size: 15px; }
+    .categories { gap: 20px; }
+    .category-header { margin-bottom: 15px; }
+    .category-card { flex: 0 0 85%; scroll-snap-align: start; }
+    .news-list { scroll-snap-type: x mandatory; }
+    .category-card img { height: auto; aspect-ratio: 16 / 9; }
+    .latest-card { flex-direction: column; gap: 12px; }
+    .latest-image { width: 100%; }
+    .sidebar-projects { grid-template-columns: minmax(0, 1fr); }
+    .project-card { max-width: 320px; margin-inline: auto; }
+    .site-header .right-side { gap: 8px; }
+    .site-header .tvplay, .site-header .live-blue, .site-header .live-red { padding: 9px 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .main-news img, .small-news img, .category-card img, .video-image img, .latest-image img, .play-button { transition: none; }
+}
+

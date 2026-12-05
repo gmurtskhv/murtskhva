@@ -1,0 +1,212 @@
+
+.contact-page {
+    width: 92%;
+    max-width: 1220px;
+    margin: 30px auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(250px, 1fr);
+    gap: 20px;
+
+    color: rgb(35, 41, 44);
+}
+
+
+/* მარცხენა მხარე */
+
+.contact-section h2 {
+    font-size: 22px;
+    margin-bottom: 28px;
+}
+
+
+/* საკონტაქტო ინფორმაციის ნაცრისფერი ბლოკი */
+
+.contact-info {
+    display: flex;
+    background-color: #eceeef;
+
+    border-left: 3px solid rgb(200, 16, 46);
+    padding: 24px;
+}
+
+
+/* მისამართის ნაწილი */
+
+.contact-address {
+    flex: 1;
+    padding-right: 24px;
+}
+
+
+/* ცხელი ხაზის ნაწილი */
+
+.contact-hotline {
+    flex: 1;
+    border-left: 1px solid rgb(204, 204, 204);
+    padding-left: 24px;
+}
+
+
+/* სათაურები */
+
+.contact-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+
+/* ტექსტი */
+
+.contact-info p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+
+/* ტელეფონის ნომრები */
+
+.contact-info a {
+    display: block;
+    color: rgb(200, 16, 46);
+    text-decoration: none;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+
+/* ელექტრონული ფოსტა */
+
+.contact-info .contact-email {
+    color: rgb(22, 133, 184);
+}
+
+
+/* ქვედა შეტყობინება */
+
+.contact-message {
+    border-top: 1px solid rgb(204, 204, 204);
+    margin-top: 24px;
+    padding-top: 28px;
+    font-size: 15px;
+}
+
+
+/*---------------- დოკუმენტის ძიება ----------------*/
+
+.document-sidebar {
+    border-left: 1px solid rgb(204, 204, 204);
+    padding-left: 20px;
+}
+
+.document-sidebar h3 {
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+
+/* ფორმის განლაგება */
+
+.document-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+/* საძიებო ველები */
+
+.document-form input,
+.document-form select {
+    width: 100%;
+    height: 48px;
+
+    padding: 0 15px;
+
+    border: 1px solid rgb(181, 181, 181);
+    border-radius: 6px;
+
+    background-color: rgb(255, 255, 255);
+    color: rgb(119, 119, 119);
+
+    font-size: 15px;
+}
+
+.document-form input::placeholder {
+    color: rgb(170, 170, 170);
+}
+
+.document-form input:focus,
+.document-form select:focus {
+    outline: 2px solid rgb(200, 16, 46);
+}
+
+
+/* ძიების ღილაკი */
+
+.document-form button {
+    width: 100%;
+    height: 48px;
+
+    margin-top: 8px;
+
+    background-color: rgb(255, 255, 255);
+    color: rgb(200, 16, 46);
+
+    border: 1px solid rgb(200, 16, 46);
+    border-radius: 6px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.document-form button:hover {
+    background-color: rgb(200, 16, 46);
+    color: white;
+}
+
+
+/*---------------- Responsive ----------------*/
+
+@media (max-width: 900px) {
+
+    .contact-page {
+        grid-template-columns: 1fr;
+    }
+
+    .document-sidebar {
+        border-left: none;
+        padding-left: 0;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .contact-info {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-address {
+        padding-right: 0;
+    }
+
+    .contact-hotline {
+        border-left: none;
+        border-top: 1px solid rgb(204, 204, 204);
+
+        padding-left: 0;
+        padding-top: 20px;
+    }
+
+}

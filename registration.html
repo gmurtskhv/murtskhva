@@ -13,8 +13,7 @@
 
 <body>
 
-<header>
-    <!-- ზედა ზოლი -->
+<header class="site-header">
     <div class="top-header">
 
         <div class="left-side">
@@ -31,24 +30,25 @@
             </div>
         </div>
 
-        <div class="right-side">
-            <a href="#" class="tvplay">1TV PLAY</a>
-            <a href="#" class="live-blue"><i class="fa-brands fa-facebook"></i>LIVE</a>
-            <a href="#" class="live-red">LIVE <i class="fa-solid fa-play"></i></a>
+        <button class="burger-button" type="button" aria-label="მენიუს გახსნა" aria-expanded="false" aria-controls="site-navigation header-tools">☰</button>
+        <div class="right-side" id="header-tools">
+            <a href="https://www.1tvplay.ge" class="tvplay" target="_blank">1TV PLAY</a>
+            <a href="https://1tv.ge/fb-live/" class="live-blue" target="_blank"><i class="fa-brands fa-facebook"></i>LIVE</a>
+            <a href="https://player.1tv.ge/1tv" class="live-red" target="_blank"><strong>LIVE</strong> <i class="fa-solid fa-play"></i></a>
             <a href="registration.html"><i class="fa-solid fa-user"></i></a>
 
-            <form action="" class="search"><a href="#"><input type="text " placeholder="ძიება"><i class="fa-solid fa-magnifying-glass"></i></a></form>
+            <form action="" class="search"><input type="search" aria-label="ძიება" placeholder="ძიება"><i class="fa-solid fa-magnifying-glass"></i></form>
         </div>
 
     </div>
 
     
-    <nav>
+    <nav id="site-navigation">
         <ul class="menu-left">
-            <li><a href="#">ახალი ამბები</a></li>
+            <li><a href="news.html">ახალი ამბები</a></li>
             <li><a href="#">ტელევიზია</a></li>
             <li><a href="#">რადიო</a></li>
-            <li><a href="#">ტელეპროგრამა</a></li>
+            <li><a href="programs.html">ტელეპროგრამა</a></li>
             <li><a href="#">მოამბე</a></li>
             <li><a href="#">სპორტი</a></li>
             <li><a href="#">მეტი</a></li>

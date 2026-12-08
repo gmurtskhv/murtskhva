@@ -4,10 +4,52 @@
     box-sizing: border-box;
 }
 
+@font-face {
+    font-family: "Noto Serif Georgian";
+    src: url("fonts/static/NotoSerifGeorgian-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Serif Georgian";
+    src: url("fonts/static/NotoSerifGeorgian-ExtraBold.ttf") format("truetype");
+    font-weight: 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Noto Serif Georgian";
+    src: url("fonts/static/NotoSerifGeorgian-Black.ttf") format("truetype");
+    font-weight: 900;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: "Noto Serif Georgian";
+    src: url("fonts/static/NotoSerifGeorgian-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-display: swap;
+}
+
+
+
+
+h2{
+    font-family: "Noto Serif Georgian", sans-serif;
+}
+
+
+
 header {
     background-color: rgb(35, 35, 36);
     width: 100%;
     padding: 0 4%;
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    border-bottom: rgb(208, 197, 198) 1px solid;
 }
 
 
@@ -83,7 +125,10 @@ header {
 
 .live-red {
     background-color: red;
+    
 }
+
+
 
 
 nav {
@@ -128,7 +173,7 @@ nav a:hover {
             rgba(15, 18, 20, 0.88),
             rgba(15, 18, 20, 0.88)
         ),
-        url("photo/1795331307-iliatopuria.jpg");
+        url("photo/277384.jpg");
 
     background-size: cover;
     background-position: center;
@@ -749,3 +794,432 @@ main {
     .main-news img, .small-news img, .category-card img, .video-image img, .latest-image img, .play-button { transition: none; }
 }
 
+
+
+/*================ ახალი ამბების გვერდი ================*/
+
+.news-page {
+    width: 92%;
+    max-width: 1380px;
+    margin: 30px auto;
+    background-color: white;
+}
+
+
+/* სპორტის სექცია */
+
+.sport-section {
+    padding-bottom: 40px;
+    border-bottom: 1px solid #ccc;
+}
+
+
+/* მთავარი სათაური */
+
+.sport-heading {
+    font-size: 22px;
+    font-weight: 800;
+    color: #232324;
+    margin-bottom: 25px;
+}
+
+
+/* დიდი და პატარა სიახლეების განლაგება */
+
+.sport-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+}
+
+
+/* მარჯვენა ოთხი ბარათის განლაგება */
+
+.sport-small-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 12px;
+}
+
+
+/* ბარათები */
+
+.sport-main-card,
+.sport-card {
+    min-width: 0;
+    cursor: pointer;
+}
+
+
+/* ფოტოების კონტეინერი */
+
+.sport-image {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+
+/* დიდი ფოტო */
+
+.sport-main-card .sport-image {
+    aspect-ratio: 5 / 4;
+}
+
+
+/* პატარა ფოტოები */
+
+.sport-card .sport-image {
+    aspect-ratio: 3 / 2;
+}
+
+
+/* ყველა ფოტო */
+
+.sport-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+
+/* ფოტოების ნელა გადიდება */
+
+.sport-main-card:hover img,
+.sport-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* გამოქვეყნების თარიღი */
+
+.sport-date {
+    font-size: 13px;
+    font-weight: 600;
+    color: #626970;
+
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
+
+
+/* დიდი სიახლის სათაური */
+
+.sport-main-card h3 {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.4;
+    color: #232324;
+}
+
+
+/* პატარა სიახლეების სათაურები */
+
+.sport-card h3 {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #232324;
+}
+
+
+/* გრძელი ტექსტის სამ ხაზზე შეზღუდვა */
+
+.sport-card h3 {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+/* სათაურის ფერის შეცვლა */
+
+.sport-main-card:hover h3,
+.sport-card:hover h3 {
+    color: #c8102e;
+}
+
+
+/*================ RESPONSIVE ================*/
+
+
+/* პლანშეტი */
+
+@media (max-width: 900px) {
+
+    .sport-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sport-main-card .sport-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .sport-main-card h3 {
+        font-size: 22px;
+    }
+
+    .sport-small-grid {
+        gap: 24px;
+    }
+
+}
+
+
+/* ტელეფონი */
+
+@media (max-width: 550px) {
+
+    .news-page {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .sport-heading {
+        font-size: 19px;
+        margin-bottom: 18px;
+    }
+
+    .sport-small-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .sport-main-card h3 {
+        font-size: 20px;
+    }
+
+    .sport-card h3 {
+        font-size: 16px;
+    }
+
+    .sport-card .sport-image {
+        aspect-ratio: 16 / 9;
+    }
+
+    .sport-date {
+        margin-top: 12px;
+        margin-bottom: 8px;
+    }
+
+}
+
+
+/* მოძრაობის შემცირება */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sport-image img {
+        transition: none;
+    }
+
+}
+
+
+
+
+/*================ გადაცემების გვერდი ================*/
+
+.programs-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #23292c;
+    padding: 30px 0;
+}
+
+
+/* გადაცემების მთავარი კონტეინერი */
+
+.programs-section {
+    width: 95%;
+    max-width: 1380px;
+    margin: 0 auto;
+}
+
+
+/* მთავარი სათაური */
+
+.programs-heading {
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+
+/* ბარათების განლაგება */
+
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px 16px;
+}
+
+
+/* თითოეული გადაცემის ბარათი */
+
+.program-card {
+    position: relative;
+    aspect-ratio: 1 / 1;
+
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+/* ბარათის ფოტო */
+
+.program-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+
+/* ფოტოს ნელა გადიდება */
+
+.program-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* ფოტოზე შავი გამჭვირვალე ფონი */
+
+.program-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.15) 40%,
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+
+/* სათაურისა და დროის კონტეინერი */
+
+.program-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 24px;
+
+    color: white;
+    z-index: 1;
+}
+
+
+/* გადაცემის სათაური */
+
+.program-info h3 {
+    font-size: clamp(18px, 2vw, 26px);
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 5px;
+}
+
+
+/* გადაცემის დაწყების დრო */
+
+.program-time {
+    display: inline-block;
+
+    border: 2px solid white;
+    border-radius: 3px;
+
+    padding: 4px 8px;
+
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+
+/* მაუსის მიტანისას დროის ფერის შეცვლა */
+
+.program-card:hover .program-time {
+    background-color: white;
+    color: #23292c;
+}
+
+
+/*================ RESPONSIVE ================*/
+
+
+/* პლანშეტი */
+
+@media (max-width: 900px) {
+
+    .programs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .program-info {
+        padding: 18px;
+    }
+
+}
+
+
+/* ტელეფონი */
+
+@media (max-width: 550px) {
+
+    .programs-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .programs-page {
+        padding: 20px 0;
+    }
+
+    .programs-heading {
+        font-size: 20px;
+        margin-bottom: 18px;
+    }
+
+    .program-info h3 {
+        font-size: 22px;
+    }
+
+    .program-info {
+        padding: 20px;
+    }
+
+}
+
+
+/* მოძრაობის შემცირება */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .program-card img,
+    .program-time {
+        transition: none;
+    }
+
+    .program-card:hover img {
+        transform: none;
+    }
+
+}

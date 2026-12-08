@@ -28,4 +28,6 @@ v1.0.1 ნიშნავს შეცდომის გასწორებ�
 
 ## Live Demo
 
-[საიტის ნახვა](https://github.com/gmurtskhv/github-ui-prototype.git)
+## Live Demo
+
+[საიტის ნახვა](https://gmurtskhv.github.io/murtskhva/)
